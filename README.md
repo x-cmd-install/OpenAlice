@@ -38,22 +38,22 @@ Total: **546,965** lines of code across **3303** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,549 · **Forks**: 1,184 · **Open issues**: 182 · **Contributors**: 10
+- **Stars**: 7,552 · **Forks**: 1,184 · **Open issues**: 182 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 90 · **Merged PRs**: 1515 · **Open PRs**: 67 · **Closed issues**: 121 · **Open issues**: 61 · **Commits**: 4771
+- **Releases**: 90 · **Merged PRs**: 1516 · **Open PRs**: 68 · **Closed issues**: 121 · **Open issues**: 61 · **Commits**: 4771
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 50 | 4 | 0 | 5 | 4 |
-| last60d | 2026-10-15 | 2 | 89 | 6 | 0 | 7 | 52 |
-| 90d | 2026-09-15 | 11 | 272 | 43 | 14 | 28 | 238 |
-| last180d | 2026-06-17 | 62 | 1269 | 66 | 73 | 57 | 2113 |
-| 360d | 2025-12-19 | 90 | 1515 | 67 | 121 | 61 | 3175 |
-| last720d | 2024-12-24 | 90 | 1515 | 67 | 121 | 61 | 4771 |
+| 30d | 2026-11-15 | 1 | 51 | 5 | 0 | 5 | 4 |
+| last60d | 2026-10-16 | 2 | 90 | 7 | 0 | 7 | 52 |
+| 90d | 2026-09-16 | 11 | 273 | 43 | 13 | 28 | 238 |
+| last180d | 2026-06-18 | 62 | 1268 | 67 | 73 | 57 | 2113 |
+| 360d | 2025-12-20 | 90 | 1516 | 68 | 121 | 61 | 3175 |
+| last720d | 2024-12-25 | 90 | 1516 | 68 | 121 | 61 | 4771 |
 
 ## Release assets
 
@@ -142,4 +142,4 @@ Install metadata for OpenAlice lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:50:16Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:33:53Z._
