@@ -14,15 +14,15 @@ x install OpenAlice
 
 ## Code insight
 
-Total: **546,965** lines of code across **3303** files in the top 5 languages.
+Total: **610,846** lines of code across **3415** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 327,977 | 24,293 | 33,993 | 2294 |
-| Tsx | 103,778 | 2,503 | 8,242 | 541 |
+| TypeScript | 366,160 | 25,052 | 36,764 | 2365 |
+| Tsx | 129,551 | 2,776 | 10,049 | 582 |
 | Python | 38,413 | 2,983 | 6,736 | 298 |
-| JavaScript | 33,822 | 523 | 1,961 | 157 |
-| Css | 20,760 | 228 | 2,973 | 13 |
+| JavaScript | 34,287 | 555 | 2,015 | 157 |
+| Css | 20,768 | 226 | 2,976 | 13 |
 
 ## Source
 
@@ -32,106 +32,76 @@ Total: **546,965** lines of code across **3303** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.95.0-beta.3` (2026-09-24)
-- **Last commit**: 2026-11-22
-- **Assets in release**: 73
+- **Latest**: `v0.95.0` (2026-12-27)
+- **Last commit**: 2026-12-27
+- **Assets in release**: 43
 
 ## Popularity
 
-- **Stars**: 7,609 · **Forks**: 1,195 · **Open issues**: 185 · **Contributors**: 10
+- **Stars**: 7,615 · **Forks**: 1,197 · **Open issues**: 185 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 90 · **Merged PRs**: 1520 · **Open PRs**: 76 · **Closed issues**: 121 · **Open issues**: 64 · **Commits**: 4771
+- **Releases**: 92 · **Merged PRs**: 1544 · **Open PRs**: 78 · **Closed issues**: 121 · **Open issues**: 64 · **Commits**: 4907
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 31 | 11 | 0 | 7 | 0 |
-| last60d | 2026-10-28 | 2 | 92 | 14 | 0 | 8 | 50 |
-| 90d | 2026-09-28 | 3 | 168 | 39 | 12 | 26 | 176 |
-| last180d | 2026-06-30 | 55 | 1228 | 73 | 64 | 58 | 2045 |
-| 360d | 2026-01-01 | 90 | 1520 | 76 | 121 | 64 | 3175 |
-| last720d | 2025-01-06 | 90 | 1520 | 76 | 121 | 64 | 4771 |
+| 30d | 2026-11-28 | 2 | 52 | 13 | 0 | 7 | 42 |
+| last60d | 2026-10-29 | 4 | 116 | 16 | 0 | 8 | 113 |
+| 90d | 2026-09-29 | 5 | 184 | 39 | 11 | 26 | 127 |
+| last180d | 2026-07-01 | 56 | 1239 | 75 | 64 | 58 | 2037 |
+| 360d | 2026-01-02 | 92 | 1544 | 78 | 121 | 64 | 3245 |
+| last720d | 2025-01-07 | 92 | 1544 | 78 | 121 | 64 | 4907 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [cli-package-channels.json](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/cli-package-channels.json) | 2.1 KiB | `other` |
-| [latest-intel-mac.yml](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/latest-intel-mac.yml) | 497 B | `other` |
-| [latest-mac-arm64.yml](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/latest-mac-arm64.yml) | 515 B | `other` |
-| [latest-mac-intel.yml](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/latest-mac-intel.yml) | 497 B | `other` |
-| [latest-mac.yml](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/latest-mac.yml) | 515 B | `other` |
-| [latest.yml](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/latest.yml) | 350 B | `other` |
-| [npm-publish-order.json](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/npm-publish-order.json) | 2.4 KiB | `other` |
-| [OpenAlice-0.94.1-arm64-mac.zip](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-0.94.1-arm64-mac.zip) | 440.6 MiB | `other` |
-| [OpenAlice-0.94.1-arm64-mac.zip.blockmap](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-0.94.1-arm64-mac.zip.blockmap) | 242.3 KiB | `other` |
-| [OpenAlice-0.94.1-arm64.dmg](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-0.94.1-arm64.dmg) | 438.2 MiB | `other` |
-| [OpenAlice-0.94.1-arm64.dmg.blockmap](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-0.94.1-arm64.dmg.blockmap) | 455.7 KiB | `other` |
-| [OpenAlice-0.94.1-install](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-0.94.1-install) | 35.0 KiB | `other` |
-| [OpenAlice-0.94.1-install.ps1](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-0.94.1-install.ps1) | 19.6 KiB | `other` |
-| [OpenAlice-0.94.1-install.ps1.sha256](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-0.94.1-install.ps1.sha256) | 95 B | `other` |
-| [OpenAlice-0.94.1-install.sha256](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-0.94.1-install.sha256) | 91 B | `other` |
-| [OpenAlice-0.94.1-mac.zip](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-0.94.1-mac.zip) | 471.5 MiB | `other` |
-| [OpenAlice-0.94.1-mac.zip.blockmap](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-0.94.1-mac.zip.blockmap) | 254.7 KiB | `other` |
-| [OpenAlice-0.94.1.dmg](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-0.94.1.dmg) | 468.7 MiB | `other` |
-| [OpenAlice-0.94.1.dmg.blockmap](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-0.94.1.dmg.blockmap) | 493.1 KiB | `other` |
-| [openalice-0.94.1.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/openalice-0.94.1.tgz) | 13.5 KiB | `native/unknown` |
-| [openalice-bin.SRCINFO](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/openalice-bin.SRCINFO) | 868 B | `other` |
-| [OpenAlice-Broker-alpaca-0.94.1-darwin-arm64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-alpaca-0.94.1-darwin-arm64.tgz) | 4.6 MiB | `native/darwin/arm64` |
-| [OpenAlice-Broker-alpaca-0.94.1-darwin-x64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-alpaca-0.94.1-darwin-x64.tgz) | 4.6 MiB | `native/darwin/x64` |
-| [OpenAlice-Broker-alpaca-0.94.1-linux-arm64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-alpaca-0.94.1-linux-arm64.tgz) | 4.5 MiB | `native/linux/arm64` |
-| [OpenAlice-Broker-alpaca-0.94.1-linux-x64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-alpaca-0.94.1-linux-x64.tgz) | 4.5 MiB | `native/unknown` |
-| [OpenAlice-Broker-alpaca-0.94.1-win32-x64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-alpaca-0.94.1-win32-x64.tgz) | 4.5 MiB | `native/win/x64` |
-| [OpenAlice-Broker-ccxt-0.94.1-darwin-arm64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-ccxt-0.94.1-darwin-arm64.tgz) | 17.8 MiB | `native/darwin/arm64` |
-| [OpenAlice-Broker-ccxt-0.94.1-darwin-x64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-ccxt-0.94.1-darwin-x64.tgz) | 17.8 MiB | `native/darwin/x64` |
-| [OpenAlice-Broker-ccxt-0.94.1-linux-arm64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-ccxt-0.94.1-linux-arm64.tgz) | 17.7 MiB | `native/linux/arm64` |
-| [OpenAlice-Broker-ccxt-0.94.1-linux-x64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-ccxt-0.94.1-linux-x64.tgz) | 17.7 MiB | `native/unknown` |
-| [OpenAlice-Broker-ccxt-0.94.1-win32-x64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-ccxt-0.94.1-win32-x64.tgz) | 17.7 MiB | `native/win/x64` |
-| [OpenAlice-Broker-ibkr-0.94.1-darwin-arm64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-ibkr-0.94.1-darwin-arm64.tgz) | 2.4 MiB | `native/darwin/arm64` |
-| [OpenAlice-Broker-ibkr-0.94.1-darwin-x64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-ibkr-0.94.1-darwin-x64.tgz) | 2.4 MiB | `native/darwin/x64` |
-| [OpenAlice-Broker-ibkr-0.94.1-linux-arm64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-ibkr-0.94.1-linux-arm64.tgz) | 2.4 MiB | `native/linux/arm64` |
-| [OpenAlice-Broker-ibkr-0.94.1-linux-x64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-ibkr-0.94.1-linux-x64.tgz) | 2.4 MiB | `native/unknown` |
-| [OpenAlice-Broker-ibkr-0.94.1-win32-x64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-ibkr-0.94.1-win32-x64.tgz) | 2.4 MiB | `native/win/x64` |
-| [OpenAlice-Broker-leverup-0.94.1-darwin-arm64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-leverup-0.94.1-darwin-arm64.tgz) | 13.4 MiB | `native/darwin/arm64` |
-| [OpenAlice-Broker-leverup-0.94.1-darwin-x64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-leverup-0.94.1-darwin-x64.tgz) | 13.4 MiB | `native/darwin/x64` |
-| [OpenAlice-Broker-leverup-0.94.1-linux-arm64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-leverup-0.94.1-linux-arm64.tgz) | 12.4 MiB | `native/linux/arm64` |
-| [OpenAlice-Broker-leverup-0.94.1-linux-x64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-leverup-0.94.1-linux-x64.tgz) | 12.4 MiB | `native/unknown` |
-| [OpenAlice-Broker-leverup-0.94.1-win32-x64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-leverup-0.94.1-win32-x64.tgz) | 12.4 MiB | `native/win/x64` |
-| [OpenAlice-Broker-longbridge-0.94.1-darwin-arm64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-longbridge-0.94.1-darwin-arm64.tgz) | 18.4 MiB | `native/darwin/arm64` |
-| [OpenAlice-Broker-longbridge-0.94.1-darwin-x64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-longbridge-0.94.1-darwin-x64.tgz) | 17.1 MiB | `native/darwin/x64` |
-| [OpenAlice-Broker-longbridge-0.94.1-linux-arm64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-longbridge-0.94.1-linux-arm64.tgz) | 55.1 MiB | `native/linux/arm64` |
-| [OpenAlice-Broker-longbridge-0.94.1-linux-x64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-longbridge-0.94.1-linux-x64.tgz) | 60.3 MiB | `native/unknown` |
-| [OpenAlice-Broker-longbridge-0.94.1-win32-x64.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-longbridge-0.94.1-win32-x64.tgz) | 13.0 MiB | `native/win/x64` |
-| [OpenAlice-Broker-Packs-0.94.1-darwin-arm64.json](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-Packs-0.94.1-darwin-arm64.json) | 1.6 KiB | `native/darwin/arm64` |
-| [OpenAlice-Broker-Packs-0.94.1-darwin-x64.json](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-Packs-0.94.1-darwin-x64.json) | 1.6 KiB | `native/darwin/x64` |
-| [OpenAlice-Broker-Packs-0.94.1-linux-arm64.json](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-Packs-0.94.1-linux-arm64.json) | 1.7 KiB | `native/linux/arm64` |
-| [OpenAlice-Broker-Packs-0.94.1-linux-x64.json](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-Packs-0.94.1-linux-x64.json) | 1.7 KiB | `other` |
-| [OpenAlice-Broker-Packs-0.94.1-win32-x64.json](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice-Broker-Packs-0.94.1-win32-x64.json) | 1.6 KiB | `native/win/x64` |
-| [openalice-cli-0.94.1-darwin-arm64.tar.gz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/openalice-cli-0.94.1-darwin-arm64.tar.gz) | 45.9 MiB | `native/darwin/arm64` |
-| [openalice-cli-0.94.1-darwin-arm64.tar.gz.sha256](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/openalice-cli-0.94.1-darwin-arm64.tar.gz.sha256) | 107 B | `native/darwin/arm64` |
-| [openalice-cli-0.94.1-darwin-x64.tar.gz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/openalice-cli-0.94.1-darwin-x64.tar.gz) | 48.3 MiB | `native/darwin/x64` |
-| [openalice-cli-0.94.1-darwin-x64.tar.gz.sha256](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/openalice-cli-0.94.1-darwin-x64.tar.gz.sha256) | 105 B | `native/darwin/x64` |
-| [openalice-cli-0.94.1-linux-arm64.tar.gz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/openalice-cli-0.94.1-linux-arm64.tar.gz) | 56.1 MiB | `native/linux/arm64` |
-| [openalice-cli-0.94.1-linux-arm64.tar.gz.sha256](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/openalice-cli-0.94.1-linux-arm64.tar.gz.sha256) | 106 B | `native/linux/arm64` |
-| [openalice-cli-0.94.1-linux-x64.tar.gz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/openalice-cli-0.94.1-linux-x64.tar.gz) | 56.1 MiB | `native/unknown` |
-| [openalice-cli-0.94.1-linux-x64.tar.gz.sha256](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/openalice-cli-0.94.1-linux-x64.tar.gz.sha256) | 104 B | `other` |
-| [openalice-cli-0.94.1-win32-arm64.tar.gz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/openalice-cli-0.94.1-win32-arm64.tar.gz) | 55.8 MiB | `native/win/arm64` |
-| [openalice-cli-0.94.1-win32-arm64.tar.gz.sha256](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/openalice-cli-0.94.1-win32-arm64.tar.gz.sha256) | 106 B | `native/win/arm64` |
-| [openalice-cli-0.94.1-win32-x64.tar.gz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/openalice-cli-0.94.1-win32-x64.tar.gz) | 59.3 MiB | `native/win/x64` |
-| [openalice-cli-0.94.1-win32-x64.tar.gz.sha256](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/openalice-cli-0.94.1-win32-x64.tar.gz.sha256) | 104 B | `native/win/x64` |
-| [openalice-darwin-arm64-0.94.1.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/openalice-darwin-arm64-0.94.1.tgz) | 46.6 MiB | `native/darwin/arm64` |
-| [openalice-darwin-x64-0.94.1.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/openalice-darwin-x64-0.94.1.tgz) | 48.6 MiB | `native/darwin/x64` |
-| [openalice-linux-arm64-0.94.1.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/openalice-linux-arm64-0.94.1.tgz) | 57.0 MiB | `native/linux/arm64` |
-| [openalice-linux-x64-0.94.1.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/openalice-linux-x64-0.94.1.tgz) | 56.5 MiB | `native/unknown` |
-| [openalice-windows-arm64-0.94.1.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/openalice-windows-arm64-0.94.1.tgz) | 56.8 MiB | `native/win/arm64` |
-| [openalice-windows-x64-0.94.1.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/openalice-windows-x64-0.94.1.tgz) | 59.9 MiB | `native/win/x64` |
-| [openalice.rb](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/openalice.rb) | 5.5 KiB | `other` |
-| [OpenAlice.Setup.0.94.1.exe](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice.Setup.0.94.1.exe) | 259.6 MiB | `other` |
-| [OpenAlice.Setup.0.94.1.exe.blockmap](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/OpenAlice.Setup.0.94.1.exe.blockmap) | 256.4 KiB | `other` |
-| [PKGBUILD](https://github.com/TraderAlice/OpenAlice/releases/download/v0.94.1/PKGBUILD) | 2.3 KiB | `other` |
+| [cli-package-channels.json](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/cli-package-channels.json) | 2.1 KiB | `other` |
+| [latest-intel-mac.yml](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/latest-intel-mac.yml) | 497 B | `other` |
+| [latest-mac-arm64.yml](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/latest-mac-arm64.yml) | 515 B | `other` |
+| [latest-mac-intel.yml](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/latest-mac-intel.yml) | 497 B | `other` |
+| [latest-mac.yml](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/latest-mac.yml) | 515 B | `other` |
+| [latest.yml](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/latest.yml) | 350 B | `other` |
+| [npm-publish-order.json](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/npm-publish-order.json) | 2.4 KiB | `other` |
+| [OpenAlice-0.95.0-arm64-mac.zip](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/OpenAlice-0.95.0-arm64-mac.zip) | 443.1 MiB | `other` |
+| [OpenAlice-0.95.0-arm64-mac.zip.blockmap](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/OpenAlice-0.95.0-arm64-mac.zip.blockmap) | 245.0 KiB | `other` |
+| [OpenAlice-0.95.0-arm64.dmg](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/OpenAlice-0.95.0-arm64.dmg) | 440.5 MiB | `other` |
+| [OpenAlice-0.95.0-arm64.dmg.blockmap](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/OpenAlice-0.95.0-arm64.dmg.blockmap) | 462.4 KiB | `other` |
+| [OpenAlice-0.95.0-install](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/OpenAlice-0.95.0-install) | 35.3 KiB | `other` |
+| [OpenAlice-0.95.0-install.ps1](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/OpenAlice-0.95.0-install.ps1) | 20.0 KiB | `other` |
+| [OpenAlice-0.95.0-install.ps1.sha256](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/OpenAlice-0.95.0-install.ps1.sha256) | 95 B | `other` |
+| [OpenAlice-0.95.0-install.sha256](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/OpenAlice-0.95.0-install.sha256) | 91 B | `other` |
+| [OpenAlice-0.95.0-mac.zip](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/OpenAlice-0.95.0-mac.zip) | 473.9 MiB | `other` |
+| [OpenAlice-0.95.0-mac.zip.blockmap](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/OpenAlice-0.95.0-mac.zip.blockmap) | 256.7 KiB | `other` |
+| [OpenAlice-0.95.0.dmg](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/OpenAlice-0.95.0.dmg) | 471.0 MiB | `other` |
+| [OpenAlice-0.95.0.dmg.blockmap](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/OpenAlice-0.95.0.dmg.blockmap) | 498.0 KiB | `other` |
+| [openalice-0.95.0.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-0.95.0.tgz) | 13.5 KiB | `native/unknown` |
+| [openalice-bin.SRCINFO](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-bin.SRCINFO) | 868 B | `other` |
+| [openalice-cli-0.95.0-darwin-arm64.tar.gz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-cli-0.95.0-darwin-arm64.tar.gz) | 47.8 MiB | `native/darwin/arm64` |
+| [openalice-cli-0.95.0-darwin-arm64.tar.gz.sha256](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-cli-0.95.0-darwin-arm64.tar.gz.sha256) | 107 B | `native/darwin/arm64` |
+| [openalice-cli-0.95.0-darwin-x64.tar.gz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-cli-0.95.0-darwin-x64.tar.gz) | 50.3 MiB | `native/darwin/x64` |
+| [openalice-cli-0.95.0-darwin-x64.tar.gz.sha256](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-cli-0.95.0-darwin-x64.tar.gz.sha256) | 105 B | `native/darwin/x64` |
+| [openalice-cli-0.95.0-linux-arm64.tar.gz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-cli-0.95.0-linux-arm64.tar.gz) | 58.1 MiB | `native/linux/arm64` |
+| [openalice-cli-0.95.0-linux-arm64.tar.gz.sha256](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-cli-0.95.0-linux-arm64.tar.gz.sha256) | 106 B | `native/linux/arm64` |
+| [openalice-cli-0.95.0-linux-x64.tar.gz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-cli-0.95.0-linux-x64.tar.gz) | 58.2 MiB | `native/unknown` |
+| [openalice-cli-0.95.0-linux-x64.tar.gz.sha256](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-cli-0.95.0-linux-x64.tar.gz.sha256) | 104 B | `other` |
+| [openalice-cli-0.95.0-win32-arm64.tar.gz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-cli-0.95.0-win32-arm64.tar.gz) | 57.8 MiB | `native/win/arm64` |
+| [openalice-cli-0.95.0-win32-arm64.tar.gz.sha256](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-cli-0.95.0-win32-arm64.tar.gz.sha256) | 106 B | `native/win/arm64` |
+| [openalice-cli-0.95.0-win32-x64.tar.gz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-cli-0.95.0-win32-x64.tar.gz) | 61.1 MiB | `native/win/x64` |
+| [openalice-cli-0.95.0-win32-x64.tar.gz.sha256](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-cli-0.95.0-win32-x64.tar.gz.sha256) | 104 B | `native/win/x64` |
+| [openalice-darwin-arm64-0.95.0.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-darwin-arm64-0.95.0.tgz) | 48.5 MiB | `native/darwin/arm64` |
+| [openalice-darwin-x64-0.95.0.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-darwin-x64-0.95.0.tgz) | 50.6 MiB | `native/darwin/x64` |
+| [openalice-linux-arm64-0.95.0.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-linux-arm64-0.95.0.tgz) | 59.1 MiB | `native/linux/arm64` |
+| [openalice-linux-x64-0.95.0.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-linux-x64-0.95.0.tgz) | 58.6 MiB | `native/unknown` |
+| [openalice-windows-arm64-0.95.0.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-windows-arm64-0.95.0.tgz) | 58.8 MiB | `native/win/arm64` |
+| [openalice-windows-x64-0.95.0.tgz](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-windows-x64-0.95.0.tgz) | 61.8 MiB | `native/win/x64` |
+| [openalice.rb](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice.rb) | 5.5 KiB | `other` |
+| [OpenAlice.Setup.0.95.0.exe](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/OpenAlice.Setup.0.95.0.exe) | 261.8 MiB | `other` |
+| [OpenAlice.Setup.0.95.0.exe.blockmap](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/OpenAlice.Setup.0.95.0.exe.blockmap) | 258.9 KiB | `other` |
+| [PKGBUILD](https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/PKGBUILD) | 2.3 KiB | `other` |
 
 ## Improve this data
 
@@ -142,4 +112,4 @@ Install metadata for OpenAlice lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:27:33Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:24:18Z._
