@@ -14,46 +14,46 @@ x install OpenAlice
 
 ## Code insight
 
-Total: **610,846** lines of code across **3415** files in the top 5 languages.
+Total: **610,850** lines of code across **3415** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | TypeScript | 366,160 | 25,052 | 36,764 | 2365 |
 | Tsx | 129,551 | 2,776 | 10,049 | 582 |
 | Python | 38,413 | 2,983 | 6,736 | 298 |
-| JavaScript | 34,287 | 555 | 2,015 | 157 |
+| JavaScript | 34,291 | 555 | 2,015 | 157 |
 | Css | 20,768 | 226 | 2,976 | 13 |
 
 ## Source
 
 - **Upstream**: <https://github.com/TraderAlice/OpenAlice>
 - **Homepage**: <https://openalice.ai>
-- **License**: AGPL-3.0
+- **License**: MIT
 
 ## Release
 
 - **Latest**: `v0.95.0` (2026-12-27)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-31
 - **Assets in release**: 43
 
 ## Popularity
 
-- **Stars**: 7,631 · **Forks**: 1,202 · **Open issues**: 189 · **Contributors**: 11
+- **Stars**: 7,640 · **Forks**: 1,201 · **Open issues**: 189 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 92 · **Merged PRs**: 1544 · **Open PRs**: 87 · **Closed issues**: 121 · **Open issues**: 68 · **Commits**: 4907
+- **Releases**: 92 · **Merged PRs**: 1546 · **Open PRs**: 87 · **Closed issues**: 121 · **Open issues**: 68 · **Commits**: 4910
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 47 | 21 | 0 | 11 | 42 |
-| last60d | 2026-11-01 | 4 | 116 | 25 | 0 | 12 | 113 |
-| 90d | 2026-10-02 | 5 | 126 | 33 | 0 | 21 | 127 |
-| last180d | 2026-07-04 | 49 | 1219 | 84 | 64 | 62 | 2037 |
-| 360d | 2026-01-05 | 92 | 1544 | 87 | 121 | 68 | 3245 |
-| last720d | 2025-01-10 | 92 | 1544 | 87 | 121 | 68 | 4907 |
+| 30d | 2026-12-02 | 2 | 49 | 21 | 0 | 11 | 43 |
+| last60d | 2026-11-02 | 4 | 118 | 25 | 0 | 12 | 114 |
+| 90d | 2026-10-03 | 5 | 127 | 33 | 0 | 21 | 128 |
+| last180d | 2026-07-05 | 48 | 1218 | 84 | 61 | 62 | 2038 |
+| 360d | 2026-01-06 | 92 | 1546 | 87 | 121 | 68 | 3246 |
+| last720d | 2025-01-11 | 92 | 1546 | 87 | 121 | 68 | 4910 |
 
 ## Release assets
 
@@ -112,4 +112,4 @@ Install metadata for OpenAlice lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:13:20Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:33:32Z._
