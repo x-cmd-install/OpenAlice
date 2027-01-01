@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 20467,
       "digest": "sha256:969cf6fc77b4383d5aa2ce06897e332f0d33af95e8c6f283ca3efaca6b4e41db",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-27T23:03:41Z",
       "updated_at": "2026-12-27T23:03:41Z",
       "browser_download_url": "https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/OpenAlice-0.95.0-install.ps1"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 95,
       "digest": "sha256:40c48f65e6c0507cbf39c46e10ab2de83b55693dd2db5233c54500562099ba54",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-27T23:03:41Z",
       "updated_at": "2026-12-27T23:03:41Z",
       "browser_download_url": "https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/OpenAlice-0.95.0-install.ps1.sha256"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 91,
       "digest": "sha256:fcbd15cce828acb3d07e35b0e7280d2acabf3c70de833b88a066a8f83b8ab536",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-27T23:03:41Z",
       "updated_at": "2026-12-27T23:03:41Z",
       "browser_download_url": "https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/OpenAlice-0.95.0-install.sha256"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 868,
       "digest": "sha256:dcbd89d55f0f06b815b8e1a7478a2e15dc80179c3f72fbd2bf6e4b92877e0a0d",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-27T23:03:41Z",
       "updated_at": "2026-12-27T23:03:41Z",
       "browser_download_url": "https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-bin.SRCINFO"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 60954623,
       "digest": "sha256:9cd19c11804c06b8b6fc8452287364f43ae9504c92c37e83931c14e282af2a6b",
-      "download_count": 5,
+      "download_count": 9,
       "created_at": "2026-12-27T23:03:41Z",
       "updated_at": "2026-12-27T23:03:53Z",
       "browser_download_url": "https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-cli-0.95.0-linux-arm64.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 106,
       "digest": "sha256:0adf54cacedab7091c97d07d6d3b6bf4f4f523f57b9d2931812d3c10d3cfa08d",
-      "download_count": 4,
+      "download_count": 9,
       "created_at": "2026-12-27T23:03:41Z",
       "updated_at": "2026-12-27T23:03:41Z",
       "browser_download_url": "https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-cli-0.95.0-linux-arm64.tar.gz.sha256"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 60978357,
       "digest": "sha256:6194cc144a9204654f373173168c841279d7ac6b967dbf4889c18f9dc3f6b76f",
-      "download_count": 21,
+      "download_count": 26,
       "created_at": "2026-12-27T23:03:41Z",
       "updated_at": "2026-12-27T23:03:45Z",
       "browser_download_url": "https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-cli-0.95.0-linux-x64.tar.gz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 104,
       "digest": "sha256:fb8d2048b7d9dda40d410f459cb14efad2f387a7afcb4eb9a5e7aeea1942cab5",
-      "download_count": 17,
+      "download_count": 20,
       "created_at": "2026-12-27T23:03:41Z",
       "updated_at": "2026-12-27T23:03:41Z",
       "browser_download_url": "https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-cli-0.95.0-linux-x64.tar.gz.sha256"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 64087059,
       "digest": "sha256:15e97335e35a6f47f38c3bc5aef5aa19cdf660172f5a1e58418d05b30d809b36",
-      "download_count": 42,
+      "download_count": 45,
       "created_at": "2026-12-27T23:03:41Z",
       "updated_at": "2026-12-27T23:03:45Z",
       "browser_download_url": "https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-cli-0.95.0-win32-x64.tar.gz"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 104,
       "digest": "sha256:88b371f8d4805211bd4c7f6d800c554fde34c33f118903f7c1aebe18f76dc60a",
-      "download_count": 57,
+      "download_count": 62,
       "created_at": "2026-12-27T23:03:41Z",
       "updated_at": "2026-12-27T23:03:41Z",
       "browser_download_url": "https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice-cli-0.95.0-win32-x64.tar.gz.sha256"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 5618,
       "digest": "sha256:ff22162b6ea225e4ad3166d311eed06e853fff89d441c84adf7e2e8aaab58c8c",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-27T23:03:41Z",
       "updated_at": "2026-12-27T23:03:41Z",
       "browser_download_url": "https://github.com/TraderAlice/OpenAlice/releases/download/v0.95.0/openalice.rb"
